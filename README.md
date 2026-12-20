@@ -47,11 +47,7 @@ complex-visual-lab/
 └── .gitignore   # 忽略本地临时文件
 ```
 
-## 快速部署到 GitHub Pages
 
-1. 在 GitHub 新建公开仓库（例如 `complex-visual-lab`），上传本目录下全部文件。
-2. 进入仓库 **Settings → Pages → Build and deployment**，选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)` 并保存。
-3. 等待约 1 分钟即可在电脑、手机与 iPad 浏览器直接访问在线链接。
 
 ## 开源协议
 
