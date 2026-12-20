@@ -4,7 +4,7 @@
 
 纯前端单文件 HTML + Three.js 3D 交互课件（零构建、零后端、开箱即用，已针对桌面端与 **iPad / Apple Pencil 触控** 深度优化）。
 
-- **在线体验（启用 GitHub Pages 后可用）**：`https://l766774.github.io/complex-visual-lab/`（如仓库名不同，替换为对应仓库名即可）
+- **在线体验（启用 GitHub Pages 后可用）**： https://l766774.github.io/complex-visual-lab/
 - **本地离线打开**：直接下载 `index.html` 用任意现代浏览器双击打开即可运行（3D 场景内置 4 条国内/国际 Three.js CDN 自动回退；断网时 2D 交互模块仍可正常运行）。
 
 ---
